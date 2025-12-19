@@ -1,0 +1,19 @@
+01:07:26 [DEBUG] (1) tree: Trying insert of 30 at [_, _, _] node;
+01:07:26 [DEBUG] (1) tree: Successfull insert with result [30, _, _]
+01:07:26 [DEBUG] (1) tree: Trying insert of 40 at [30, _, _] node;
+01:07:26 [DEBUG] (1) tree: Successfull insert with result [30, 40, _]
+01:07:26 [DEBUG] (1) tree: Trying insert of 15 at [30, 40, _] node;
+01:07:26 [DEBUG] (1) tree: Successfull insert with result [15, 30, 40]
+01:07:26 [DEBUG] (1) tree: Trying SPLIT at [15, 30, 40]
+01:07:26 [DEBUG] (1) tree: Sucessfull SPLIT in [30, _, _] with childs [15, _, _], [40, _, _]
+01:07:26 [DEBUG] (1) tree: Trying insert of 20 at [30, _, _] node;
+01:07:26 [DEBUG] (1) tree: Trying insert of 20 at [15, _, _] node;
+01:07:26 [DEBUG] (1) tree: Successfull insert with result [15, 20, _]
+01:07:26 [DEBUG] (1) tree: Trying insert of 80 at [30, _, _] node;
+01:07:26 [DEBUG] (1) tree: Trying insert of 80 at [40, _, _] node;
+01:07:26 [DEBUG] (1) tree: Successfull insert with result [40, 80, _]
+01:07:26 [DEBUG] (1) tree: Tree snapshot:
+[30, _, _]
+    [15, 20, _]
+    [40, 80, _]
+
